@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #0b1324;
+  background: #f4f7eb;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  isolation: isolate;
+  background-color: #f4f7eb;
+  background-image: radial-gradient(circle at 88% 10%, rgba(31, 157, 107, 0.2), transparent 32%),
+    radial-gradient(circle at 8% 88%, rgba(255, 216, 77, 0.32), transparent 30%),
+    radial-gradient(circle at 68% 96%, rgba(11, 19, 36, 0.1), transparent 26%),
+    linear-gradient(rgba(244, 247, 235, 0.78), rgba(244, 247, 235, 0.94)),
+    linear-gradient(#dce4da 1px, transparent 1px),
+    linear-gradient(90deg, #dce4da 1px, transparent 1px);
+  background-size: cover, cover, cover, auto, 32px 32px, 32px 32px;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  z-index: 0;
+  pointer-events: none;
+  border: 2px solid rgba(11, 19, 36, 0.12);
+}
+
+body::before {
+  width: 420px;
+  height: 420px;
+  right: -160px;
+  top: 80px;
+  transform: rotate(18deg);
+  background: rgba(31, 157, 107, 0.1);
+}
+
+body::after {
+  width: 300px;
+  height: 300px;
+  left: -140px;
+  bottom: 20px;
+  transform: rotate(-14deg);
+  background: rgba(255, 216, 77, 0.22);
+}
+
+::selection {
+  background: #fff3c4;
+  color: #0b1324;
+}
+
+:focus-visible {
+  outline: 3px solid #1f9d6b;
+  outline-offset: 2px;
+}
+
+@layer components {
+  .paper-panel {
+    @apply rounded-none border-2 border-ink bg-white shadow-hard;
+  }
+
+  .soft-panel {
+    @apply rounded-none border-2 border-ink bg-white;
+  }
+
+  .label {
+    @apply block text-[10px] font-extrabold uppercase tracking-[0.14em] text-muted;
+  }
+
+  .field {
+    @apply mt-2 w-full rounded-none border-2 border-line bg-white px-3 py-2.5 text-[13px] text-muted placeholder:text-muted/70 focus:border-signal focus:text-ink focus:outline-none;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-none border-2 border-ink bg-white px-4 py-2 text-[10px] font-extrabold uppercase tracking-[0.14em] text-ink shadow-hard-sm transition hover:-translate-y-0.5 hover:bg-mist active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-y-0;
+  }
+
+  .btn-primary {
+    @apply border-ink bg-signal text-white hover:bg-signal hover:text-white;
+  }
+
+  .btn-sun {
+    @apply bg-mist text-ink;
+  }
+
+  .link-button {
+    @apply inline-flex items-center gap-1.5 rounded-none px-1 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-signal transition hover:text-ink;
+  }
+
+  .tag {
+    @apply rounded-none border border-line bg-white px-2 py-1 text-[9px] font-bold uppercase tracking-[0.14em] text-muted;
+  }
+
+  .section-kicker {
+    @apply text-[10px] font-extrabold uppercase tracking-[0.18em] text-muted;
+  }
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.decor-shape-a,
+.decor-shape-b {
+  position: fixed;
+  z-index: 0;
+  pointer-events: none;
+  border: 2px solid #0b1324;
+  opacity: 0.1;
+}
+
+.decor-shape-a {
+  width: 340px;
+  height: 340px;
+  right: -110px;
+  top: 90px;
+  transform: rotate(18deg);
+  background: #1f9d6b;
+}
+
+.decor-shape-b {
+  width: 250px;
+  height: 250px;
+  left: -120px;
+  bottom: 40px;
+  transform: rotate(-14deg);
+  background: #ffd84d;
+}
+
+.studio-shell {
+  position: relative;
+  z-index: 1;
+}
+
+.markdown-body p {
+  margin: 0 0 0.75rem;
+}
+
+.markdown-body p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0 0 0.75rem 1.25rem;
+  list-style: disc;
+}
+
+.markdown-body code {
+  background: #fff3c4;
+  border: 1px solid #dce4da;
+  border-radius: 0;
+  padding: 0 4px;
+  font-size: 0.85em;
+}
+
+.markdown-body table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 0 0 0.75rem;
+  font-size: 11px;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid #dce4da;
+  padding: 4px 6px;
+  text-align: left;
+  white-space: nowrap;
+}

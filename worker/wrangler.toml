@@ -1,0 +1,22 @@
+name = "daydream-ai-studio-api"
+main = "index.js"
+compatibility_date = "2026-11-28"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = false
+
+[vars]
+CLERK_PUBLISHABLE_KEY = "pk_test_cmVsYXRpdmUtY2hpY2tlbi02NDQxLmNsZXJrLmFjY291bnRzLmRldiQ"
+ALLOWED_ORIGINS = "http://localhost:5173,http://localhost:3000,https://daydream-ai-studio.pages.dev"
+
+[[kv_namespaces]]
+binding = "STUDIO_KV"
+id = "c869794584fe4183b6ff6bf19cc82fca"
+preview_id = "d6000979c50f4e58b84b65de85becfac"
+
+[[durable_objects.bindings]]
+name = "USAGE_LIMITER"
+class_name = "GlobalUsageLimiter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GlobalUsageLimiter"]

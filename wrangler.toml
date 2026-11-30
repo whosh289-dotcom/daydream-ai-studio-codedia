@@ -1,0 +1,12 @@
+name = "daydream-ai-studio"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-28"
+
+# The API Worker holds CLERK_SECRET_KEY and the studio-owned Adaption key.
+services = [
+  { binding = "API", service = "daydream-ai-studio-api" },
+]
+
+[vars]
+CLERK_PUBLISHABLE_KEY = "pk_test_cmVsYXRpdmUtY2hpY2tlbi02NDQxLmNsZXJrLmFjY291bnRzLmRldiQ"
+ALLOWED_ORIGINS = "http://localhost:5173,http://localhost:3000,https://daydream-ai-studio.pages.dev"

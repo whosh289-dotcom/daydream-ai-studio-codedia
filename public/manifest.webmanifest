@@ -1,0 +1,11 @@
+{
+  "name": "Daydream AI Studio",
+  "short_name": "Daydream",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F7EB",
+  "theme_color": "#F4F7EB",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

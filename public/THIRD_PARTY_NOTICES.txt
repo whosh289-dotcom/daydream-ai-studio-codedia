@@ -1,0 +1,38 @@
+Daydream AI Studio — Third-Party Notices, Data Processors & Licences
+========================================================================
+
+1. Service & Data Processors
+----------------------------
+Daydream AI Studio is a private, noindex workspace operated for authorised
+users and temporary guest sessions. Depending on the tools you use, data is
+processed by the following third-party services:
+
+- Clerk (clerk.com): Authentication, session tokens, and account UI.
+- Cloudflare (cloudflare.com): Pages hosting, Workers, KV storage, and Durable Objects.
+- Adaption Labs (adaptionlabs.ai): Hosted dataset indexing and AI inference
+  (models: qwen3.5-397b for Agent answers, gemma-4-31b-it for Launch and Translate).
+
+Users must only upload or ingest datasets they have the legal right and licence
+to process and transmit to these services. AI-generated outputs and synthetic
+datasets should be independently verified before relying on them.
+
+2. Starter & Sample Dataset Attribution
+---------------------------------------
+- Toy sales demo: Deterministic synthetic sample data authored for this studio.
+- Default URL ingest sample (Plotly Iris dataset):
+  Source: https://raw.githubusercontent.com/plotly/datasets/master/iris.csv
+  Original dataset: R.A. Fisher (1936), Iris flower data set (public domain).
+
+3. Open-Source Software Licences
+--------------------------------
+This application bundles the following open-source libraries:
+
+- React & React DOM (18.x) — MIT License — Copyright (c) Meta Platforms, Inc.
+- @clerk/react & @clerk/backend — MIT License — Copyright (c) Clerk, Inc.
+- lucide-react — ISC License — Copyright (c) Lucide Contributors
+- react-markdown — MIT License — Copyright (c) Espen Hovlandsdal / Titus Wormer
+- remark-gfm — MIT License — Copyright (c) Titus Wormer
+- Tailwind CSS — MIT License — Copyright (c) Tailwind Labs, Inc.
+
+All MIT and ISC licensed components are provided "AS IS", without warranty of
+any kind, express or implied.
